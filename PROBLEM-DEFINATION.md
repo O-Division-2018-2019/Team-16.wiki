@@ -1,4 +1,4 @@
-# **Need Statement:Shoe polishing bot**
+# **Need Statement:Autometic Shoe Polishing Bot**
 **Questions**
 * what is the budget?
 * what kind of shoe should it polish?
@@ -13,45 +13,63 @@
 * should it polish the shoe within five minutes?
 * In how many days do you need the machine?
 
-|**OBSERVATION FROM LITERATURE SURVEY**|
-|--------------------------------------|
- |* The budget is around five thousand rupees.|
- |* It should polish a leather shoe.|
- |* The machine should be compact.|
- |* It should polish minimum 10 number of shoe.|
- |* It should have 2 different colour to polish the shoe.|
- |* It should brush normally before actual polishing.|
- |* yes.I need to have indicator.|
- |* yes i need to have indicator.|
- |* I want it to be waterproof.|
- |* It should have battery backup.|
- |* The shoe should be polished within 5 minutes.|
- |* I need it in a month or as quickly as possible.|
+|SI.no.|OBSERVATION FROM LITERATURE SURVEY**|
+|------|-----------------------------------|
+ |1|The budget is around five thousand rupees.|
+ |2|It should polish a leather shoe.|
+ |3|The machine should be compact.|
+ |4|It should polish minimum 10 number of shoe.|
+ |5|It should have 2 different colour to polish the shoe.|
+ |6|It should brush normally before actual polishing.|
+ |7|yes.I need to have indicator.|
+ |8|yes i need to have indicator.|
+ |9|I want it to be waterproof.|
+ |10|It should have battery backup.|
+ |11|The shoe should be polished within 5 minutes.|
+ |12|I need it in a month or as quickly as possible.|
 
-**1.1**
-**OBJECTIVES IDENTIFIED**               
-* The machine should be very compact.    
-* It should be waterproof.
-* It should be user friendly.
+## versinon 1.1
+|SI.NO.|OBJECTIVES IDENTIFIED| 
+|------|---------------------|
+|1|The machine should be very compact|
+|2|It should bew terproof|
+|3|It should be user friendly|
 
-**1.2 Identify constraints**
-* Budget is around 5000 rupees.
-* It should polish 2 different colors.
-* It should be ready within a month.
-* It should polish within 5 minutes.
+## version 1.2
+|SI.NO.|OBJECTIVES IDENTIFIED| 
+|------|---------------------|
+|1|The machine should be very compact|
+|2|It should bew terproof|
+|3|It should be user friendly| 
+|SI.NO.|IDENTIFY CONSTRAINTS|
+|1|Budget is around 5000 rupees.|
+|2|It should polish 2 different colors.|
+|3|It should be ready within a month.|
+|4|It should polish within 5 minutes.|
 
-**1.3 Functions**
-* It should have sensors installed.
-* It should have a good power backup.
-* It should brush the shoe before polishing.
+## version 1.3
+|SI.NO.|OBJECTIVES IDENTIFIED| 
+|------|---------------------|
+|1|The machine should be very compact|
+|2|It should bew terproof|
+|3|It should be user friendly| 
+|SI.NO.|IDENTIFY CONSTRAINTS|
+|1|Budget is around 5000 rupees.|
+|2|It should polish 2 different colors.|
+|3|It should be ready within a month.|
+|4|It should polish within 5 minutes| 
+|SI.NO.|FUNCTIONS|
+|1|It should have sensors installed.|
+|2|It should have a good power backup.
+|3|It should brush the shoe before polishing.
 
-**1.4 PCC CHART** 
+## 1.4 PCC CHART 
 
-|OBJECTIVEs|USER FRIENDLY|COMPACT|TIME|SCORE|
+|OBJECTIVES|USER FRIENDLY|COMPACT|TIME|SCORE|
 |---------|--------------|-------|----|-----|
-|USER FRIENDLY|***|0|1|1|
-|COMPACT|0|*|1|1|
-|TIME|1|0|1|2|
-   
+|USER FRIENDLY|***|1|1|2|
+|COMPACT|0|***|1|1|
+|TIME|1|1|***|2|
+   ### To design the autometic shoe polishing it should polish the shoe in less time and user friendly. 
 
 
