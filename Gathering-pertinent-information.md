@@ -44,12 +44,12 @@
 ### fig[7](Brown and black shoe polishing machine)
 ### But these machines still we use it by hand so some people come up with the solution which we when put the shoe in polishing it automatically sense that and starts polishing by itself this is done by interfacing Arduino with sensors.
 ![](https://tse1.mm.bing.net/th?id=OIP.93q1YqAF06oQV2H6W0XQDAAAAA&pid=15.1&P=0&w=195&h=173)
-### fig[8](Autometic shoe polishing machine)
+### fig[8](Automatic shoe polishing machine)
 ## 7.	Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 ### I)The machine should be automatic by using Arduino mega
 ### For this century we need to get proper efficiency with less cost and most important thing is that the machine can use less work by us. So the idea comes about digital almost every street is or every colony have digital technology.so we need to prepare objects which can touch with digital.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC0V2MM2o-upGcNt_ePeh_KR-WQbVL0fN5jGOWNg2GhaTOh3jm)
-### fig[9](Autometic shoe machine)
+### fig[9](Automatic shoe machine)
 ### II)The machine has two colours brown and black for polishing
 ###          We know that basically the shoe are of two type colours black and brown so we need to design product which polishes both black and brown shoe.
 ### III)It should also wash the shoe before polishing
