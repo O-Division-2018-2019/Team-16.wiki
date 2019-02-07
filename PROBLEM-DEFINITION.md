@@ -1,81 +1,36 @@
 # **Need Statement:Automatic Shoe Polishing Bot**
-**Questions such as**
-* what is the budget?
-* what kind of shoe should it polish?
-* what should be the size of the machine?
-* what is the minimum size of the shoe?
-* how many types of colours should it polish?
-* do you need any type of cleaner before polishing?
-* should it have indication sensor after the shoe gets polished?
-* Do you need any indication to know quantity of wax?
-* which type of material should be used to make machine?
-* should it have a power backup?
-* should it polish the shoe within five minutes?
-* In how many days do you need the machine ready?
-* what should be weight of machine?
+|SI.NO.|Questions|Answers|Remarks|
+|------|---------|-------|-------|
+|1|For which purpose do you need the bot?|To polish a shoe|objective|
+|2|what kind of shoe should it polish?|It should polish a leather shoe|constraint|
+|3|what should be the size of the machine?|The machine should be compact|objective|
+|4|what is the minimum size of the shoe|It should polish minimum 10 numbered adult shoe|constraint|
+|5|how many types of colours should it polish?|It should polish black and brown colour shoe|constraint|
+|6|do you need any type of cleaner before polishing?|To clean the dust,it should brush normally before actual polishing|function|
+|7|should it have indication sensor after the shoe gets polished?|it need to have indication|function|
+|8|Do you need any indication to know quantity of wax?|it need to have indication|function|
+|9|which type of material should be used to make machine?|quality of materials according to the budget|objective|
+|10|should it polish the shoe within five minutes?|The shoe should be polished within 5 minutes|constraint|
+|11|In how many days do you need the machine ready?|The machine should ready within 3 months|constraints|
+|12|what should be weight of machine?|It should be light in weight|objective|
+|13|Where is the bot implemented?|It is used for hotel purpose|objective|
+|14|what is the budget?|The budget is around five thousand rupees|constraint|
+|15|Which form of wax should it have?(Liquid or solid)|Solid wax|constraint| 
 
-|SI.no.|OBSERVATION FROM LITERATURE SURVEY**|
-|------|-----------------------------------|
- |1|The budget is around five thousand rupees.|
- |2|It should polish a leather shoe.|
- |3|The machine should be compact.|
- |4|It should polish minimum 10 number of shoe.|
- |5|It should have 2 different colour to polish the shoe.|
- |6|To clean the dust,it should brush normally before actual polishing.|
- |7|yes.I need to have indicator.|
- |8|yes i need to have indicator.|
- |9|I want it to be waterproof.|
- |10|It should have battery backup.|
- |11|The shoe should be polished within 5 minutes.|
- |12|I need it in a month or as quickly as possible.|
- |13|It should be less in weight|
+## 1.1
+The bot is made to polish a shoe,it should be compact and materials used should be according to the budget.Bot should have a brush for cleaning the dust before polish.The Bot should be light in weight.The bot should be easy to use and the maintenance of it should be less.We are making this bot for hotel purpose.  
+## 1.2
+The bot is made to polish a shoe,it should be compact and materials used should be according to the budget.Bot should have a brush for cleaning the dust before polish.The Bot should be light in weight.The bot should be easy to use and the maintenance of it should be less.We are making this bot for hotel purpose.The budget of bot is five thousand rupees.Basically,the shoes are of brown or black.So it should polish black or brown coloured shoes.The bot should polish a leather shoe.It should polish minimum ten numbered adult shoe .A shoe should be polished within five minutes.The wax which the bot uses is in solid form.It will be implemented within three months.
 
-## version 1.1
-|SI.NO.|OBJECTIVES IDENTIFIED| 
-|------|---------------------|
-|1|The machine should be very compact|
-|2|It should be waterproof|
-|3|It should be user friendly|
-|4|It should be less in weight|
+ ## PCC CHART 
 
+|OBJECTIVES|POLISHING SHOE|USER FRIENDLY|COMPACT|TIME|SCORE|
+|---------|---------------|--------------|-------|----|-----|
+|POLISHING SHOE|***|1|1|1|3|
+|USER FRIENDLY|0|***|1|1|2|
+|COMPACT|1|0|***|1|2|
+|TIME|1|0|0|***|1|
+ ### To design an automatic shoe polishing bot which polishes a shoe which is user friendly and takes less time to polish a shoe. 
+## 1.3
 
-## version 1.2
-|SI.NO.|OBJECTIVES IDENTIFIED| 
-|------|---------------------|
-|1|The machine should be very compact|
-|2|It should be waterproof|
-|3|It should be user friendly| 
-|4|It should be less in weight|
-|SI.NO.|IDENTIFY CONSTRAINTS|
-|1|Budget is around 5000 rupees.|
-|2|It should polish 2 different coloured shoe.|
-|3|It should be ready within a month.|
-|4|It should polish a shoe within 5 minutes.|
-
-## version 1.3
-|SI.NO.|OBJECTIVES IDENTIFIED| 
-|------|---------------------|
-|1|The machine should be very compact|
-|2|It should be waterproof|
-|3|It should be user friendly| 
-|4|It should be less in weight|
-|SI.NO.|IDENTIFY CONSTRAINTS|
-|1|Budget is around 5000 rupees.|
-|2|It should polish 2 different coloured shoe.|
-|3|It should be ready within a month.|
-|4|It should polish a shoe within 5 minutes| 
-|SI.NO.|FUNCTIONS|
-|1|It should have sensors installed.|
-|2|It should have a good power backup.
-|3|To clean the dust,it should brush the shoe before polishing.
-
-## 1.4 PCC CHART 
-
-|OBJECTIVES|USER FRIENDLY|COMPACT|TIME|SCORE|
-|---------|--------------|-------|----|-----|
-|USER FRIENDLY|***|1|1|2|
-|COMPACT|0|***|1|1|
-|TIME|1|1|***|2|
-   ### To design an automatic shoe polishing bot which is user friendly and takes less time to polish a shoe. 
-
-
+The bot is made to polish a shoe,it should be compact and materials used should be according to the budget.Bot should have a brush for cleaning the dust before polish.The Bot should be light in weight.The bot should be easy to use and the maintenance of it should be less.We are making this bot for hotel purpose.The budget of bot is five thousand rupees.Basically,the shoes are of brown or black.So it should polish black or brown coloured shoes.The bot should polish a leather shoe.It should polish minimum ten numbered adult shoe .A shoe should be polished within five minutes.The wax which the bot uses is in solid form.It will be implemented within three months.when we keep the shoe inside the bot it senses it and starts polishing.It shows the amount of wax present in the bot.
