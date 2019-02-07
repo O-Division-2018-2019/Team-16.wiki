@@ -1,22 +1,22 @@
 
 
 ## 1.What kind of information sources are to be searched?
-### Our team need statement is “Automatic shoe polishing machine” before starting to get the solution we need to design the component, so we started to literature survey and start to finding that the existing product information and collected the benefits and non benefits of product.   First we do search in google and collected one product information which is related to our project in engineersgarage.com prepared by baba atomic company. The product which they prepared it is very expensive and we are trying to make the the product with less cost so that it should be used by ordinary persons.  
+### Our team need statement is “Automatic shoe polishing machine” before starting to get the solution we need to design the component, so we begin with literature survey and started finding the existing product information and collected the benefits and non benefits of product.   First we searched in google and collected information of a product which is related to our project in engineersgarage.com prepared by baba atomic company. The product which they prepared is very expensive and we are trying to make the the product with less cost so that it is affordable by maximum people.  
 ## 2.	What are the existing solutions to the problem?
-### Searching all the information in internet we concluded that there is no separate components for cleaning and polishing and very less number of product which are run automatic but they are expensive. 
+### Searching all the information in internet we concluded that there is no separate component for cleaning and polishing simultaneously and there exist very less number of product which are automatic and they are expensive. 
 ## 3.Have you gone through any DIY projects?  
-### As this is our first project so we did not gone for DIY project
+### As this is our first project so we did not be through any of the DIY project
 ## 4.What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects)
 ## a)ARDUINO MEGA 
-### Arduino is one type of device which is single board microcontroller and use for making various sensor components and kit playing devices  also used for building digital devices.
+### Arduino is one type of device which is single board microcontroller and is used for making various sensor components and kit playing devices , also used for building digital devices.
 ![Arduino mega](https://tse4.mm.bing.net/th?id=OIP.kpVM9jyOJV73PCX1Fkp-ZQHaDv&pid=15.1&P=0&w=329&h=167)
 ### fig[1](Arduino mega)
 ## b)IR SENSOR
-### The IR sensor are sense that how much is heated the device and also sense the motion of device .The IR sensors are commonly obsorb the infra radiations It can also use in industry for safety alert.
+### The IR sensor is which sense the heat and motion of the devices .The IR sensors commonly obsorb the infra radiations .It can also be used in industry for safety alert.
 ![](https://tse2.mm.bing.net/th?id=OIP.rDMJ3XPEC5j4EJTtfBD-DwHaGK&pid=15.1&P=0&w=228&h=190)
-### fig[2](iR sensor)
+### fig[2](IR sensor)
 ## c)DC MOTOR
-### Dc motor always converts electrical energy int mechanical energy.Basically motors have very high speed so they are using in larger industry but in our problem we are using 30 to 60 rpm. 
+### Dc motor always converts electrical energy into mechanical energy.Basically motors have very high speed so they are used in larger industry ,but in our case we use 30 to 60 rpm DC motor. 
 ![](https://tse1.mm.bing.net/th?id=OIP.nACASZbcMAgdsEM6FYNMHgHaHa&pid=15.1&P=0&w=300&h=300)
 ### fig[3](DC motor)
 ## d)2 CHANNEL RELAY
