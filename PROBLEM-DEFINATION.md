@@ -1,9 +1,9 @@
-# **Need Statement:Autometic Shoe Polishing Bot**
+# **Need Statement:Automatic Shoe Polishing Bot**
 **Questions**
 * what is the budget?
 * what kind of shoe should it polish?
 * what should be the size of the machine?
-* what is the size of the shoe?
+* what is the minimum size of the shoe?
 * how many types of colours should it have?
 * do you need any type of cleaner before polishing?
 * should it have indication sensor after the shoe gets polished?
