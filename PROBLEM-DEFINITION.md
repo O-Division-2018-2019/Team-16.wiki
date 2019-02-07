@@ -12,6 +12,7 @@
 * should it have a power backup?
 * should it polish the shoe within five minutes?
 * In how many days do you need the machine?
+* what should be weight of machine?
 
 |SI.no.|OBSERVATION FROM LITERATURE SURVEY**|
 |------|-----------------------------------|
@@ -27,25 +28,29 @@
  |10|It should have battery backup.|
  |11|The shoe should be polished within 5 minutes.|
  |12|I need it in a month or as quickly as possible.|
+ |13|It should be less in weight|
 
 ## versinon 1.1
 |SI.NO.|OBJECTIVES IDENTIFIED| 
 |------|---------------------|
 |1|The machine should be very compact|
-|2|It should bew terproof|
+|2|It should be waterproof|
 |3|It should be user friendly|
+|4|It should be less in weight|
+
 
 ## version 1.2
 |SI.NO.|OBJECTIVES IDENTIFIED| 
 |------|---------------------|
 |1|The machine should be very compact|
-|2|It should bew terproof|
+|2|It should be waterproof|
 |3|It should be user friendly| 
+|4|It should be less in weight|
 |SI.NO.|IDENTIFY CONSTRAINTS|
 |1|Budget is around 5000 rupees.|
-|2|It should polish 2 different colors.|
+|2|It should polish 2 different colored shoe.|
 |3|It should be ready within a month.|
-|4|It should polish within 5 minutes.|
+|4|It should polish a shoe within 5 minutes.|
 
 ## version 1.3
 |SI.NO.|OBJECTIVES IDENTIFIED| 
@@ -53,11 +58,12 @@
 |1|The machine should be very compact|
 |2|It should bew terproof|
 |3|It should be user friendly| 
+|4|It should be less in weight|
 |SI.NO.|IDENTIFY CONSTRAINTS|
 |1|Budget is around 5000 rupees.|
-|2|It should polish 2 different colors.|
+|2|It should polish 2 different colored shoe.|
 |3|It should be ready within a month.|
-|4|It should polish within 5 minutes| 
+|4|It should polish a shoe within 5 minutes| 
 |SI.NO.|FUNCTIONS|
 |1|It should have sensors installed.|
 |2|It should have a good power backup.
@@ -70,6 +76,6 @@
 |USER FRIENDLY|***|1|1|2|
 |COMPACT|0|***|1|1|
 |TIME|1|1|***|2|
-   ### To design the autometic shoe polishing it should polish the shoe in less time and user friendly. 
+   ### To design an automatic shoe polishing bot which is user friendly and takes less time to polish a shoe. 
 
 
