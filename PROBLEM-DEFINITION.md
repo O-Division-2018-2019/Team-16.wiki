@@ -22,17 +22,16 @@
 |------|----------|
 |1|The bot is used for polish a shoe|
 |2|The machine should be compact|
-|3|quality of materials according to the budget|
-|4|It should be light in weight|
-|5|It is used for hotel purpose|
+|3|It should be light in weight|
+|4|It is used for hotel purpose|
  ## 1.2
 ## PCC CHART
-|OBJECTIVES|POLISHING SHOE|USER FRIENDLY|COMPACT|TIME|SCORE|
+|OBJECTIVES|POLISHING SHOE|WEIGHT|COMPACT|PURPOSE|SCORE|
 |---------|---------------|--------------|-------|----|-----|
 |POLISHING SHOE|***|1|1|1|3|
-|USER FRIENDLY|0|***|1|1|2|
+|WEIGHT|0|***|1|1|2|
 |COMPACT|1|0|***|0|1|
-|TIME|1|0|1|***|2|
+|PURPOSE|1|0|1|***|2|
  ### To design an automatic shoe polishing bot which polishes a shoe which is user friendly and takes less time to polish a shoe.
 ## Rank priority among the objectives.
 ### 1.The bot is used for polish a shoe.
