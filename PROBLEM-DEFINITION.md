@@ -35,7 +35,7 @@
  ### To design an automatic shoe polishing bot which polishes a shoe which is user friendly and takes less time to polish a shoe.
 ## Rank priority among the objectives.
 ### 1.The bot is used for polish a shoe.
-### 2.quality of materials according to the budget.
+### 2.The bot should be compact.
 ### 3.It should be light in weight.
 ### 4.It is used for hotel purpose.
 ### The bot is made to polish a shoe,it should be compact and materials used should be according to the budget.Bot should have a brush for cleaning the dust before polish.The Bot should be light in weight.The bot should be easy to use and the maintenance of it should be less.We are making this bot for hotel purpose.
