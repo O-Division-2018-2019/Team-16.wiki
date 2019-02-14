@@ -6,13 +6,23 @@
 
 **BLACKBOX**
 
-          Electricity->                                ->Sound
-             Programs->    **AUTOMATIC SHOE**         ->Device works
-                           **POLISHING BOT **         ->Polishes shoe
+|Electricity->||->Sound|
+|Programs->|**AUTOMATIC SHOE**|->Device works|
+||**POLISHING BOT**|->Polishes shoe|
 
 **FUNCTIONS OF THE SYSTEM**
-|1.Indicator for wax completion|
-|-----------------------------|
-|2.Sensors for automatic shoe polishing|
-|3.Brush the dust before polishing|
-|4.polishing a shoe|
+
+|sl.no|Functions|
+|-----|---------|
+|1|Indicator for wax completion|
+|2|Sensors for automatic shoe polishing|
+|3|Brush the dust before polishing|
+|4|polishing a shoe|
+
+
+|Function|Mean1|Mean2|Mean3|
+|--------|-----|-----|-----|
+|Cleaning the dust|Brush|Blowdry|Vaccum|
+|Applying Wax|Solid|Spray|Liquid|
+|Indication for completing the process|Light|Sound|Display|
+|Brushes|Brass brush|Sponge brush||
