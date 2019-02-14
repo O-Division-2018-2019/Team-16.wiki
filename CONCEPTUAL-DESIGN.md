@@ -2,7 +2,7 @@
 |------|-------|
 |Electricity|Sound|
 |Programs|Device works|
-|work|Polishes shoe|
+|indicaters|Polishes shoe|
 
 **BLACKBOX**
 
