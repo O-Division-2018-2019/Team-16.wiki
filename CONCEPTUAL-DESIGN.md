@@ -28,3 +28,20 @@
 |Indication for completing the process|Light|Sound|Display|
 |Brushes|Brass brush|Sponge brush|
 
+# concept 1:(Brush,liquid wax,light indication,brass brush)
+
+![img_20190217_223616](https://user-images.githubusercontent.com/47130880/52916552-131d8480-3307-11e9-8ade-c0fbd4f4dacc.jpg)
+
+
+# concept 2:(Brush,solid wax,sound indication,spongy brush)
+
+![img_20190217_223555](https://user-images.githubusercontent.com/47130880/52916469-e5840b80-3305-11e9-9d2e-f1ac82fa5141.jpg)
+
+
+# concept 3:(Blowdry,solid wax,light indicatin,brass brush)
+
+![img_20190217_223800](https://user-images.githubusercontent.com/47130880/52916642-23822f00-3308-11e9-9d8b-51d40a25e7d8.jpg)
+
+
+
+
