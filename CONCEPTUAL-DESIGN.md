@@ -24,16 +24,17 @@
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
 |Cleaning the dust|Brush|Blowdry|Vaccum|
-|Applying Wax|Solid|Spray|Liquid|
+|Applying wax|gear moment|rack and pinion|movement|motor shaft movement|
 |Indication for completing the process|Light|Sound|Display|
 |Brushes|Brass brush|Sponge brush|
+|validation of shoe|IR sensor|laser sensor|electromagnetic sensors|
 
-# concept 1:(Brush,liquid wax,light indication,brass brush)
+# concept 1:(Brush,gear movement,light indication,brass brush)
 
 ![img_20190217_223616](https://user-images.githubusercontent.com/47130880/52916552-131d8480-3307-11e9-8ade-c0fbd4f4dacc.jpg)
 
 
-# concept 2:(Brush,solid wax,sound indication,spongy brush)
+# concept 2:(Brush,gear movement,sound indication,spongy brush)
 
 ![img_20190217_223555](https://user-images.githubusercontent.com/47130880/52916469-e5840b80-3305-11e9-9d2e-f1ac82fa5141.jpg)
 
