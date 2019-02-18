@@ -17,7 +17,8 @@
 |4|polishing a shoe|
 
 # Functional Tree
-![img_20190216_191850](https://user-images.githubusercontent.com/47130880/52900756-02deaa00-3220-11e9-965f-b0115639c47f.jpg)
+![screenshot 2](https://user-images.githubusercontent.com/47130822/52935772-56680980-3380-11e9-989e-88f625807163.png)
+
 # Glass box representation
 ![img_20190216_190823](https://user-images.githubusercontent.com/47130880/52900766-1ee24b80-3220-11e9-989b-931936c142a1.jpg)
 
