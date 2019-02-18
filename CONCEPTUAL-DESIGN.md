@@ -39,7 +39,7 @@
 ![img_20190217_223555](https://user-images.githubusercontent.com/47130880/52916469-e5840b80-3305-11e9-9d2e-f1ac82fa5141.jpg)
 
 
-# concept 3:(Blowdry,solid wax,light indicatin,brass brush)
+# concept 3:(Blowdry,motor shaft movement,light indicatin,brass brush)
 
 ![img_20190217_223800](https://user-images.githubusercontent.com/47130880/52916642-23822f00-3308-11e9-9d8b-51d40a25e7d8.jpg)
 
