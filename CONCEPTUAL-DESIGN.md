@@ -20,7 +20,7 @@
 ![screenshot 2](https://user-images.githubusercontent.com/47130822/52935772-56680980-3380-11e9-989e-88f625807163.png)
 
 # Glass box representation
-![img_20190216_190823](https://user-images.githubusercontent.com/47130880/52900766-1ee24b80-3220-11e9-989b-931936c142a1.jpg)
+![glass box](https://user-images.githubusercontent.com/47130880/52945792-8c18ec80-3398-11e9-9f55-1a134b14b078.png)
 
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
