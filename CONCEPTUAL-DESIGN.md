@@ -6,7 +6,7 @@
 
 **BLACKBOX**
 
-![black box](https://user-images.githubusercontent.com/47130880/52946636-760c2b80-339a-11e9-8789-9f1d6d480166.png)
+![black](https://user-images.githubusercontent.com/47130880/52947599-33981e00-339d-11e9-9922-5e9401701e4a.png)
 
 **FUNCTIONS OF THE SYSTEM**
 
