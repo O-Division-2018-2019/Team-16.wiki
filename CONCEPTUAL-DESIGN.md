@@ -5,7 +5,8 @@
 |indicaters|Polishes shoe|
 
 **BLACKBOX**
-![img_20190216_190844](https://user-images.githubusercontent.com/47130880/52900724-687e6680-321f-11e9-9ea8-375ca8ed9af5.jpg)
+
+![black box](https://user-images.githubusercontent.com/47130880/52946636-760c2b80-339a-11e9-8789-9f1d6d480166.png)
 
 **FUNCTIONS OF THE SYSTEM**
 
@@ -18,6 +19,17 @@
 
 # Functional Tree
 ![screenshot 2](https://user-images.githubusercontent.com/47130822/52935772-56680980-3380-11e9-989e-88f625807163.png)
+
+# 1.Brush the dust
+### * Brush the dust
+### * Initiating the process
+# 2.Shoe polish
+### * Applying solid black wax
+### * Validating the shoe
+# 3.Indication for wax completion
+### * Showing indicators for wax completion
+### * Indication of completion of shoe polishing
+### * Terminating the shoe polish
 
 # Glass box representation
 ![glass box](https://user-images.githubusercontent.com/47130880/52945792-8c18ec80-3398-11e9-9f55-1a134b14b078.png)
