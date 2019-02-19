@@ -1,12 +1,12 @@
 |INPUTS|OUTPUTS|
 |------|-------|
 |Electricity|Sound|
-|Programs|Device works|
-|indicaters|Polishes shoe|
+|wax|Polishes shoe|
 
 **BLACKBOX**
 
-![black](https://user-images.githubusercontent.com/47130880/52947599-33981e00-339d-11e9-9922-5e9401701e4a.png)
+![loop](https://user-images.githubusercontent.com/47130880/52994185-c89e2400-343c-11e9-905f-2d78574340b7.png)
+
 
 **FUNCTIONS OF THE SYSTEM**
 
@@ -33,7 +33,8 @@
 ### * Terminating the shoe polish
 
 # Glass box representation
-![glass box](https://user-images.githubusercontent.com/47130880/52945792-8c18ec80-3398-11e9-9f55-1a134b14b078.png)
+![glasssss](https://user-images.githubusercontent.com/47130880/52995570-07ce7400-3441-11e9-9560-4e218007bb86.png)
+
 
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
@@ -45,13 +46,12 @@
 
 # concept 1:(Brush,gear movement,light indication,brass brush)
 
-![img_20190217_223616](https://user-images.githubusercontent.com/47130880/52916552-131d8480-3307-11e9-8ade-c0fbd4f4dacc.jpg)
+![img_20190219_113715](https://user-images.githubusercontent.com/47130880/52994255-fc794980-343c-11e9-90dd-20a9068a2d48.jpg)
 
 
 # concept 2:(Brush,gear movement,sound indication,spongy brush)
 
-![img_20190217_223555](https://user-images.githubusercontent.com/47130880/52916469-e5840b80-3305-11e9-9d2e-f1ac82fa5141.jpg)
-
+![img_20190219_113736](https://user-images.githubusercontent.com/47130880/52994243-f71bff00-343c-11e9-9cda-063624d0d086.jpg)
 
 # concept 3:(Blowdry,motor shaft movement,light indicatin,brass brush)
 
