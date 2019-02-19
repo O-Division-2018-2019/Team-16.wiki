@@ -13,9 +13,9 @@
 |Compact|4|Datum|+|+|-|
 |Purpose|7|Datum|0|+|0|
 |Cost|5|Datum|+|+|+|
-|+score|0|31|+23|+11|
-|-score|0||0|-8|-20|
-|Total|0|+31|+15|-9|
+|+score|0|0|31|+23|+11|
+|-score|0|0|0|-8|-20|
+|Total|0|0|+31|+15|-9|
 
 The best concept selected is Design 2
 
