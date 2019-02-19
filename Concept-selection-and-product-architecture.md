@@ -19,6 +19,9 @@
 
 The best concept selected is Design 2
 
+![img_20190219_113736](https://user-images.githubusercontent.com/47130880/53018973-b7273d00-3479-11e9-9e29-e4b800da216c.jpg)
+
+
 |Design idea no.|Objective|Score given|justification|
 |---------------|---------|-----------|-------------|
 |2|Polish shoe|8|Presence of gear|
@@ -26,13 +29,53 @@ The best concept selected is Design 2
 ||Compact|4|As compare to design 1 it has less components and more efficiency|
 ||Purpose|7|It occupies less space|
 ||Cost|5|As expensive materials are used|
-|3|Polish shoe|8|It has less standard bresh|
-||Weight|6|It contains less materials|
-||Compact|4|It contains blowdry as cleaner|
-||Purpose|7|It occupies less space|
-||Cost|5|It contains less cost as compare to design 1|
-|4|Polish shoe|8|It uses more wax|
-||Weight|6|it has less weight as compare to design 1|
-||Compact|4|It contains rack and pinion|
-||Purpose|7|It oocpies more space|
-||Cost|5|it cpontains more costed materials|
+|3|Polish shoe|7|It has less standard bresh|
+||Weight|5|It contains less materials|
+||Compact|3|It contains blowdry as cleaner|
+||Purpose|6|It occupies less space|
+||Cost|4|It contains less cost as compare to design 1|
+|4|Polish shoe|9|It uses more wax|
+||Weight|7|it has less weight as compare to design 1|
+||Compact|3|It contains rack and pinion|
+||Purpose|6|It oocpies more space|
+||Cost|2|it contains more costed materials|
+
+# PRODUCT ARCHITECTURE
+
+## sub systems
+
+![fnctional](https://user-images.githubusercontent.com/47130880/53020093-3e75b000-347c-11e9-9653-6dfb0d02c927.png)
+
+
+## Sub system list
+
+|SI.no.|Sub system name|
+|------|---------------|
+|1|cleaning shoe|
+|2|Polishing shoe|
+|3|Indication in shoe polish|
+
+![sub1](https://user-images.githubusercontent.com/47130880/53022782-e2ae2580-3481-11e9-9cf5-f09d2b9244b5.png)
+
+## Explanation
+1.To polish the shoe energy is required.
+2.After cleaning of brush there must be interaction to polish shoe.
+3.The shoe number as maximum number 10.
+4.After cleaning it has to sense the completion of shoe. 
+
+![sub2](https://user-images.githubusercontent.com/47130880/53023448-49800e80-3483-11e9-9379-1f7293834c7e.png)
+
+## Explanation
+1.
+
+![sub3](https://user-images.githubusercontent.com/47130880/53024005-42a5cb80-3484-11e9-9cd5-ed58f7efcc5f.png)
+
+
+
+
+
+
+
+
+
+
