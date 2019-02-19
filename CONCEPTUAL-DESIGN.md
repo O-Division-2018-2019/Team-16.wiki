@@ -56,7 +56,7 @@
 
 ![img_20190217_223800](https://user-images.githubusercontent.com/47130880/52916642-23822f00-3308-11e9-9d8b-51d40a25e7d8.jpg)
 
-# concept 4:(Brush,light,rack and minion)
+# concept 4:(Brush,light,rack and pinion)
 ![img_20190218_224642](https://user-images.githubusercontent.com/47130822/52967644-b5556f00-33d0-11e9-9bb9-2907ff4f8b3f.jpg)
 
 
