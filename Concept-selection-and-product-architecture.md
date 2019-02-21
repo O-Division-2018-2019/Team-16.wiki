@@ -44,7 +44,7 @@ The best concept selected is Design 2
 
 ## sub systems
 
-![fnctional](https://user-images.githubusercontent.com/47130880/53020093-3e75b000-347c-11e9-9653-6dfb0d02c927.png)
+![screenshot 13](https://user-images.githubusercontent.com/47130880/53144782-ab479200-35c3-11e9-8049-80d4ad4294ad.png)
 
 
 ## Sub system list
@@ -55,8 +55,7 @@ The best concept selected is Design 2
 |2|Polishing shoe|
 |3|Indication in shoe polish|
 
-![sub1](https://user-images.githubusercontent.com/47130880/53022782-e2ae2580-3481-11e9-9cf5-f09d2b9244b5.png)
-
+![screenshot 22](https://user-images.githubusercontent.com/47130880/53145559-a33d2180-35c6-11e9-995f-1ecb3e81c6f5.png)
 ## Explanation
 ### 1.To polish the shoe energy is required.
 ### 2.After cleaning of brush there must be data interaction to polish shoe.
@@ -64,8 +63,7 @@ The best concept selected is Design 2
 ### 4.After cleaning it has to sense the completion of shoe.
 
 
-![sub222](https://user-images.githubusercontent.com/47130880/53026683-5f90cd80-3489-11e9-808c-efe40bac3071.png)
-
+![screenshot 21](https://user-images.githubusercontent.com/47130880/53145566-aa642f80-35c6-11e9-8433-155066fcd92b.png)
  
 ## Explanation
 ### 1.To polish and brush the shoe there must be energy interaction required.
@@ -73,8 +71,7 @@ The best concept selected is Design 2
 ### 3.For indication there should be data interaction between sub system 2 and 3.
 ### 4.To sense the completion of shoe polishing there must be the a special interaction. 
 
-![sub333](https://user-images.githubusercontent.com/47130880/53026452-f6a95580-3488-11e9-954e-9aca2ea2b8af.png)
-
+![screenshot 20](https://user-images.githubusercontent.com/47130880/53145572-ae904d00-35c6-11e9-80ab-046f8a7a5969.png)
 
 ## Explanation
 ### 1.For indication there should be data interaction between sub system 2 and 3.
