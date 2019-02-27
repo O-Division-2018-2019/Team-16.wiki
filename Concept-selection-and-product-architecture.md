@@ -42,10 +42,9 @@ The best concept selected is Design 2
 
 # PRODUCT ARCHITECTURE
 
-## sub systems
+## SUBSYSTEMS
 
-![screenshot 13](https://user-images.githubusercontent.com/47130880/53144782-ab479200-35c3-11e9-8049-80d4ad4294ad.png)
-
+![screenshot 25](https://user-images.githubusercontent.com/47130822/53510830-e75b8500-3ae4-11e9-86e0-eb5fe770e8c0.png)
 
 ## Sub system list
 
