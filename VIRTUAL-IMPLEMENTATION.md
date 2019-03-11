@@ -10,7 +10,7 @@
 |4|House of micro controller|acrylic sheet|(10×10×10)cm|1|Laser cutting|
 |5|Micro servo motor|-|5 gmcm,360 degree|1|-|
 |6|Conveyer belt|rubber sheet|30cm long and 5cm widht with high strenght|1|stichting|
-|7||||||
-|8||||||
+|7|Gears|made up of steel|Diameter of 10cm|3|-|
+|8|Clips|Made up of steel|-|2|-|
 |9||||||
 |10||||||
