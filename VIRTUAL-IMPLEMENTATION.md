@@ -12,5 +12,9 @@
 |6|Conveyer belt|rubber sheet|30cm long and 5cm widht with high strenght|1|stichting|
 |7|Gears|made up of steel|Diameter of 10cm|3|-|
 |8|Clips|Made up of steel|-|2|-|
-|9||||||
-|10||||||
+
+# FLOW CHART
+![Screenshot (29)](https://user-images.githubusercontent.com/47130822/54102626-3cee3680-43ef-11e9-80c2-88019ce855ff.png)
+
+
+
