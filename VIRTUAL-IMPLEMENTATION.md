@@ -8,7 +8,7 @@
 |2|DC geared motor|-|12v,10rpm|2|-|
 |3|Motor driver|-|L298N|1|-|
 |4|House of micro controller|acrylic sheet|(10×10×10)cm|1|Laser cutting|
-|5||||||
+|5|Micro servo motor|-|5 gmcm,360 degree|1|-|
 |6||||||
 |7||||||
 |8||||||
