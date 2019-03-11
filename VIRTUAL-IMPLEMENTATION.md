@@ -1,19 +1,32 @@
 # SUBSYSTEM 1
 ## CIRCUIT DIAGRAM
+![Screenshot (33)](https://user-images.githubusercontent.com/47130822/54121216-e4835d00-441f-11e9-8395-0d3a5850d8f3.png)
 
 ## FLOW CHART
+![1](https://user-images.githubusercontent.com/47130822/54121030-60c97080-441f-11e9-93e3-da4fc461c69a.png)
 
 ## BILL OF MATERLIALS
 
 
 
-# SUBSYSTEM 1
+# SUBSYSTEM 2
 ## CIRCUIT DIAGRAM
+![Screenshot (34)](https://user-images.githubusercontent.com/47130822/54121227-ed742e80-441f-11e9-8dd4-136a8488871b.png)
 
 ## FLOW CHART
+![2](https://user-images.githubusercontent.com/47130822/54121037-645cf780-441f-11e9-9616-ddb37ac6fc9b.png)
 
 ## BILL OF MATERLIALS
 
+# SUBSYSTEM 3
+## CIRCUIT DIAGRAM
+![Screenshot (35)](https://user-images.githubusercontent.com/47130822/54121234-f06f1f00-441f-11e9-9cc3-bddadd0ef6e5.png)
+
+## FLOW CHART
+![3](https://user-images.githubusercontent.com/47130822/54121041-67f07e80-441f-11e9-9a92-e228147a6afc.png)
+
+
+## BILL OF MATERLIALS
 
 |Sl.No|Part name|Materials with which the part is made up of|Description about part|Quantity Required|Fabrication Process|
 |-----|---------|-------------------------------------------|----------------------|-----------------|-------------------|
