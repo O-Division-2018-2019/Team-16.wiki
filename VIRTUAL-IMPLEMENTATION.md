@@ -4,10 +4,14 @@
 
 |Sl.No|Part name|Materials with which the part is made up of|Description about part|Quantity Required|Fabrication Process|
 |-----|---------|-------------------------------------------|----------------------|-----------------|-------------------|
-|1||||||
-|2||||||
-|1||||||
-|1||||||
-|1||||||
-|1||||||
-|1||||||
+|1|Micro controller|Arduino mega|AT2560|1|-|
+|2|DC geared motor|-|12v,10rpm|2|-|
+|3||||||
+|4||||||
+|5||||||
+|6||||||
+|7||||||
+|8||||||
+|9||||||
+|10||||||
+|11||||||
