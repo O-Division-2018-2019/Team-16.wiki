@@ -3,7 +3,8 @@
 ![Screenshot (33)](https://user-images.githubusercontent.com/47130822/54121216-e4835d00-441f-11e9-8395-0d3a5850d8f3.png)
 
 ## FLOW CHART
-![Screenshot (47)](https://user-images.githubusercontent.com/47130822/54406540-834dd900-4700-11e9-992d-956e6d43bcbe.png
+![Screenshot (47)](https://user-images.githubusercontent.com/47130822/54406665-f48d8c00-4700-11e9-9ee9-72a192e622cd.png)
+
 
 ## BILL OF MATERLIALS
 
