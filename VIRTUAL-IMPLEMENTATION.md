@@ -3,7 +3,7 @@
 ![Screenshot (33)](https://user-images.githubusercontent.com/47130822/54121216-e4835d00-441f-11e9-8395-0d3a5850d8f3.png)
 
 ## FLOW CHART
-![1](https://user-images.githubusercontent.com/47130822/54121030-60c97080-441f-11e9-93e3-da4fc461c69a.png)
+![Screenshot (47)](https://user-images.githubusercontent.com/47130822/54406540-834dd900-4700-11e9-992d-956e6d43bcbe.png
 
 ## BILL OF MATERLIALS
 
@@ -24,8 +24,7 @@
 ![Screenshot (34)](https://user-images.githubusercontent.com/47130822/54121227-ed742e80-441f-11e9-8dd4-136a8488871b.png)
 
 ## FLOW CHART
-![2](https://user-images.githubusercontent.com/47130822/54121037-645cf780-441f-11e9-9616-ddb37ac6fc9b.png)
-
+![Screenshot (48)](https://user-images.githubusercontent.com/47130822/54406531-7c26cb00-4700-11e9-8a16-4a5b0ef2976d.png)
 ## BILL OF MATERLIALS
 
 |Sl.No|Part name|Materials with which the part is made up of|Description about part|Quantity Required|Fabrication Process|
