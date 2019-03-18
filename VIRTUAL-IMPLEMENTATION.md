@@ -17,7 +17,7 @@
 |5|Gears|made up of steel|Diameter of 10cm|2|-|
 |6|Clips|Made up of steel|-|2|-|
 |7|Cleaner|Spongy brush|-|1|-|
-
+|8|Stand for motor|---|--|1|--|
 
 
 # SUBSYSTEM 2
@@ -37,6 +37,7 @@
 |5|Gears|made up of steel|Diameter of 10cm|1|-|
 |6|Clips|Made up of steel|-|2|-|
 |7|Polisher|Brash brush|-|1|-|
+|8|Stand for motor|---|--|1|--|
 
 # SUBSYSTEM 3
 ## CIRCUIT DIAGRAM
