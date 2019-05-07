@@ -73,8 +73,8 @@ The best concept selected is Design 2
 ![screenshot 20](https://user-images.githubusercontent.com/47130880/53145572-ae904d00-35c6-11e9-80ab-046f8a7a5969.png)
 
 ## Explanation
-### 1.For indication there should be data interaction between sub system 2 and 3.
-### 2.To sense the completion of shoe polishing there must be the a special interaction. 
+### 1.For Applying wax there should be data interaction between sub system 2 and 3.
+### 2.To spray the wax using servo motor 
 
 
 
