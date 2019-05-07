@@ -12,8 +12,8 @@
 
 |sl.no|Functions|
 |-----|---------|
-|1|Indicator for wax completion|
-|2|Sensors for automatic shoe polishing|
+|1|spraying the wax|
+|2|mit app for automatic shoe polishing|
 |3|Brush the dust before polishing|
 |4|polishing a shoe|
 
@@ -27,9 +27,9 @@
 # 2.Shoe polish
 ### * Applying solid black wax
 ### * Validating the shoe
-# 3.Indication for wax completion
-### * Showing indicators for wax completion
-### * Indication of completion of shoe polishing
+# 3.spraying the wax
+### * Using sprayer the wax should spray
+### * wax should spray on the shoe
 ### * Terminating the shoe polish
 
 # Glass box representation
@@ -39,8 +39,7 @@
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
 |Cleaning the dust|Brush|Blowdry|Vaccum|
-|Applying wax|gear moment|rack and pinion|movement|motor shaft movement|
-|Indication for completing the process|Light|Sound|Display|
+|spraying wax| sprayer| wax brush|manualy|
 |Brushes|Brass brush|Sponge brush|
 |validation of shoe|IR sensor|laser sensor|electromagnetic sensors|
 
@@ -49,7 +48,7 @@
 ![img_20190219_113715](https://user-images.githubusercontent.com/47130880/52994255-fc794980-343c-11e9-90dd-20a9068a2d48.jpg)
 
 
-# concept 2:(Brush,gear movement,sound indication,spongy brush)
+# concept 2:(Brush, motor movement,spongy brush)
 
 ![img_20190219_113736](https://user-images.githubusercontent.com/47130880/52994243-f71bff00-343c-11e9-9cda-063624d0d086.jpg)
 
