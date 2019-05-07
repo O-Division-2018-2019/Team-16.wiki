@@ -18,7 +18,10 @@
 |4|polishing a shoe|
 
 # Functional Tree
-![screenshot 9](https://user-images.githubusercontent.com/47130822/52990448-3d1d9680-342e-11e9-9fba-e948379fb1a2.png)
+
+
+![IMG-20190507-WA0006](https://user-images.githubusercontent.com/47130880/57315807-fd537a80-7111-11e9-8e66-0d400094ab5a.jpg)
+
 
 
 # 1.Brush the dust
