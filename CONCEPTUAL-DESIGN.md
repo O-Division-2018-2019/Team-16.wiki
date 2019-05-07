@@ -33,8 +33,7 @@
 ### * wax should spray on the shoe
 
 # Glass box representation
-![glasssss](https://user-images.githubusercontent.com/47130880/52995570-07ce7400-3441-11e9-9560-4e218007bb86.png)
-
+![Screenshot (103)](https://user-images.githubusercontent.com/47130880/57281225-2b13d180-70c8-11e9-86e9-683274af796a.png)
 
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
