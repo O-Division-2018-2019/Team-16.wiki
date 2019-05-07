@@ -25,12 +25,12 @@
 ### * Brush the dust
 ### * Initiating the process
 # 2.Shoe polish
-### * Applying solid black wax
+### * polish the shoe
 ### * Validating the shoe
+### * Terminating the process 
 # 3.spraying the wax
 ### * Using sprayer the wax should spray
 ### * wax should spray on the shoe
-### * Terminating the shoe polish
 
 # Glass box representation
 ![glasssss](https://user-images.githubusercontent.com/47130880/52995570-07ce7400-3441-11e9-9560-4e218007bb86.png)
@@ -39,7 +39,7 @@
 |Function|Mean1|Mean2|Mean3|
 |--------|-----|-----|-----|
 |Cleaning the dust|Brush|Blowdry|Vaccum|
-|spraying wax| sprayer| wax brush|manualy|
+|spraying wax| sprayer| wax brush|manually|
 |Brushes|Brass brush|Sponge brush|
 |validation of shoe|IR sensor|laser sensor|electromagnetic sensors|
 
